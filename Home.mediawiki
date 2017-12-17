@@ -21,6 +21,14 @@
 ** It might make sense to copy from these wikis to the main repo areas.
 * ...
 
+==== distinguish Addresses as public domain data ====
+
+==== explain Subject ====
+* and ...
+
+===== Canadian Personal Information Privacy & Electronic Documents Act =====
+
+
 == 8.0 Appendices ==
 
 == 9.0 End_notes ==
