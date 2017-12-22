@@ -2,6 +2,7 @@
 ...
 
 == 1.0 Foreword ==
+At this initial stage, these headings are not really needed.  They do, however, provide a bit of an over-view via the Table of Contents.
 
 == 2.0 Contents ==
 
