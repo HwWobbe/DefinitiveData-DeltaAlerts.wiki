@@ -10,6 +10,7 @@
 == 4.0 Introduction ==
 
 == 5.0 Findings ==
+* Provide examples of "Definitive Data"; most especially those that support the developing Address Management Authority
 
 == 6.0 Conclusions ==
 
