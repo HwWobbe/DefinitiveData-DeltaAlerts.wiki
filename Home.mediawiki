@@ -1,5 +1,5 @@
 == 0. Welcome to the DefinitiveData-DeltaAlerts wiki! ==
-...
+This information is in the very early stages of being "under construction".
 
 == 1.0 Foreword ==
 At this initial stage, these headings are not really needed.  They do, however, provide a bit of an over-view via the Table of Contents.
