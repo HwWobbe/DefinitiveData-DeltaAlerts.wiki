@@ -1,4 +1,4 @@
-==== Lede ====
+==== 0.0 Lede ====
 * initial links and Nutshell concepts are useful now.
 
 === ... ===
