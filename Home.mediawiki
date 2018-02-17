@@ -20,6 +20,8 @@ At this initial stage, these headings are not really needed.  They do, however, 
 * There is a tendency to strive for Commits that indicate the relative importance of a repo, within a month.
 
 == 7.0 Recommendations ==
+
+=== test for TransClusion ===
 * determine if TransClusion is supported in the same way as WikiPedia does
 
 === Author tasks & notes ===
