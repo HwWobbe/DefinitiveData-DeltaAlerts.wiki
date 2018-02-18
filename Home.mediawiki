@@ -1,5 +1,6 @@
 ==== 0.0 Lede ====
 * initial links and Nutshell concepts are useful now.
+* Direct editLinks are a nice refinement.
 
 === Next ... ===
 * Use the Page selector for access to deeper content.
