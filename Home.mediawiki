@@ -1,7 +1,9 @@
 ==== 0.0 Lede ====
 * initial links and Nutshell concepts are useful now.
 
-=== ... ===
+=== Next ... ===
+* Use the Page selector for access to deeper content.
+** Links might also take me to deeper content with a page.
 
 == 0. Welcome to the DefinitiveData-DeltaAlerts wiki! ==
 
