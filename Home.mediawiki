@@ -4,6 +4,9 @@
 === Next ... ===
 * Use the Page selector for access to deeper content.
 ** Links might also take me to deeper content with a page.
+* Can JW help with this Git technology?
+* Consider the need to create contexts for specific Audiences.
+* Consider using the WayBack machine to access (lost) content (that I still consider "definitive").
 
 == 0. Welcome to the DefinitiveData-DeltaAlerts wiki! ==
 
