@@ -27,6 +27,7 @@ At this initial stage, these headings are not really needed.  They do, however, 
 * There is a tendency to strive for Commits that indicate the relative importance of a repo, within a month.
 
 == 7.0 Recommendations ==
+* try using HTML on the main page to craft nested ULs
 
 === test for TransClusion ===
 * determine if TransClusion is supported in the same way as WikiPedia does
