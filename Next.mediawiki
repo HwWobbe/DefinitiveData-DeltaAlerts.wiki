@@ -1,6 +1,12 @@
+= 0.0 =
 This page is an initial 2nd page.
 * Its headings should be directly accessible.
 
+= 6.0 =
+* using the *.MD url allows direct access to the editView for these pages. *.
+* review the MD markup since italics are still evident in editView
+
 = 9.0 =
+* ...
 
 ====== test ======
