@@ -1,3 +1,4 @@
+* look up the rawHtml.anchor syntax
 * Only the initial page of these wikis should use my n.0 headings, to make better use of vertical space.
 * spawn a private repo and confirm that its wikis can be used for business discussions
 
