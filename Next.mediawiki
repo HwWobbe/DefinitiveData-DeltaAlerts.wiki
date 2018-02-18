@@ -1,3 +1,5 @@
+* Only the initial page of these wikis should use my n.0 headings, to make better use of vertical space.
+
 = 0.0 =
 This page is an initial 2nd page.
 * Its headings should be directly accessible.
