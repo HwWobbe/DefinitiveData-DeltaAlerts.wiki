@@ -38,6 +38,7 @@ At this initial stage, these headings are not really needed.  They do, however, 
 
 == 7.0 Recommendations ==
 * try using HTML on the main page to craft nested ULs
+* consider AWS use for vast distribution via TW, cocnstent with Jeremy's goals
 
 === test for TransClusion ===
 * determine if TransClusion is supported in the same way as WikiPedia does
