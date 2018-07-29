@@ -40,15 +40,18 @@ At this initial stage, these headings are not really needed.  They do, however, 
 * try using HTML on the main page to craft nested ULs
 * consider AWS use for vast distribution via TW, cocnstent with Jeremy's goals
 
-=== test for TransClusion ===
+=== Tasks ===
+
+==== test for TransClusion ====
 * determine if TransClusion is supported in the same way as WikiPedia does
 
-=== Author tasks & notes ===
+==== Author tasks & notes ====
 * The majority of my content should be placed in these wikis.  Commits are used in a limited way, simply as an activity indicator.
 ** It might make sense to copy from these wikis to the main repo areas.
 * ...
 
-==== distinguish Addresses as public domain data ====
+===== distinguish Addresses as public domain data =====
+* Cite the existing reasons that will perpetuate this view.
 
 ==== explain Subject ====
 * and ...
