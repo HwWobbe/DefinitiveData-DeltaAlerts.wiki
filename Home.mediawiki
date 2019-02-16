@@ -7,6 +7,8 @@ This wiki ...
 === Next ... ===
 * Use the Page selector for access to deeper content.
 ** Links might also take me to deeper content with a page.
+* How much might WkhD help with this?
+** What are the appropriate priorities?
 * Can JW help with this Git technology?
 * Consider the need to create contexts for specific Audiences.
 * Consider using the WayBack machine to access (lost) content (that I still consider "definitive").
