@@ -1,6 +1,7 @@
 This wiki ...
 
 ==== 0.0 Lede ====
+* you must be on a branch ...
 * initial links and Nutshell concepts are useful now.
 * Direct editLinks are a nice refinement.
 
