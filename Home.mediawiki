@@ -51,10 +51,12 @@ At this initial stage, these headings are not really needed.  They do, however, 
 * try using HTML on the main page to craft nested ULs
 * consider AWS use for vast distribution via TW, cocnstent with Jeremy's goals
 
-=== Tasks ===
+=== 7.0.7 Tasks ===
 
 ==== test for TransClusion ====
+* ...
 * determine if TransClusion is supported in the same way as WikiPedia does
+** this could help avoid sime TooBigToEdit issues
 
 ==== Author tasks & notes ====
 * The majority of my content should be placed in these wikis.  Commits are used in a limited way, simply as an activity indicator.
