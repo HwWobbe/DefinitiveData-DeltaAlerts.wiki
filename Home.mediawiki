@@ -56,7 +56,7 @@ At this initial stage, these headings are not really needed.  They do, however, 
 ==== test for TransClusion ====
 * ...
 * determine if TransClusion is supported in the same way as WikiPedia does
-** this could help avoid sime TooBigToEdit issues
+** this could help avoid some TooBigToEdit issues
 
 ==== Author tasks & notes ====
 * The majority of my content should be placed in these wikis.  Commits are used in a limited way, simply as an activity indicator.
