@@ -73,6 +73,8 @@ At this initial stage, these headings are not really needed.  They do, however, 
 
 ===== Canadian Personal Information Privacy & Electronic Documents Act =====
 
+=== 7.9.7 ===
+* ...
 
 == 8.0 Appendices ==
 
