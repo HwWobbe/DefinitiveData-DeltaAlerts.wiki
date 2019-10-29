@@ -38,6 +38,7 @@ At this initial stage, these headings are not really needed.  They do, however, 
 
 === 5.7 ===
 * 5. = Findings + .7 = (recommendations) = Tasks
+* 5.7.1: teach WikiPedia markup since it has the most popular standards.
 
 === 5.8 ===
 * FaceBook & Zuckerberg
