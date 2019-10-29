@@ -1,6 +1,7 @@
 This wiki ...
 * may use ?.5 ?.6 and ?.7 within any of the major headings
 ** add Lede links
+*** check WikiPedia for the needed markup.
 * use 7.9.7  for recommended future tasks
 * captures notes at times when edits to Files are blocked
 
