@@ -1,9 +1,6 @@
 This wiki ...
 * may use ?.5 ?.6 and ?.7 within any of the major headings
-** add Lede links
-*** check WikiPedia for the needed markup.
-* use 7.9.7  for recommended future tasks
-* captures notes at times when edits to Files are blocked
+* ...
 
 ==== 0.0 Lede ====
 * you must be on a branch ...
@@ -11,6 +8,10 @@ This wiki ...
 * Direct editLinks are a nice refinement.
 
 === Next ... ===
+* add Lede links
+** check WikiPedia for the needed markup.
+* use 7.9.7  for recommended future tasks
+* captures notes at times when edits to Files are blocked
 * Use the Page selector for access to deeper content.
 ** (external) Links might also take me to deeper content with a page.
 * How much might WkhD help with this?
