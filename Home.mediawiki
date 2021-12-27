@@ -76,7 +76,7 @@ At this initial stage, these headings are not really needed.  They do, however, 
 
 ===== Canadian Personal Information Privacy & Electronic Documents Act =====
 
-=== 7.8.7 ===
+=== 7.8.7 pending: ===
 * try printing this page
 * ...
 * review content that needs relocation  such as 
