@@ -82,7 +82,7 @@ At this initial stage, these headings are not really needed.  They do, however, 
 * review content that needs relocation  such as 
 ** https://www.kitco.com/commentaries/2019-08-12/History-of-Yield-Curve-Inversions-and-Gold.html
 
-=== 7.9.7 ===
+=== 7.9.7 ... ===
 * ...
 
 == 8.0 Appendices ==
