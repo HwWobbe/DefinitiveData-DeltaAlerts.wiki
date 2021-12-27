@@ -1,9 +1,6 @@
 This wiki ...
 * may use ?.5 ?.6 and ?.7 within any of the major headings
 ** ...
-* try printing this page
-* contains content that needs relocation  such as 
-** https://www.kitco.com/commentaries/2019-08-12/History-of-Yield-Curve-Inversions-and-Gold.html
 
 ==== 0.0 Lede ====
 * you must be on a branch ...
@@ -80,7 +77,10 @@ At this initial stage, these headings are not really needed.  They do, however, 
 ===== Canadian Personal Information Privacy & Electronic Documents Act =====
 
 === 7.8.7 ===
+* try printing this page
 * ...
+* review content that needs relocation  such as 
+** https://www.kitco.com/commentaries/2019-08-12/History-of-Yield-Curve-Inversions-and-Gold.html
 
 === 7.9.7 ===
 * ...
